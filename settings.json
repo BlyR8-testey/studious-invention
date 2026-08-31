@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "YourBotUsername",
+    "username": "Dumbo",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
+    "ip": "BROTHERHOOD-QZaS.aternos.me",
+    "port": 16768,
     "version": "",
     "try-creative": false
   },
